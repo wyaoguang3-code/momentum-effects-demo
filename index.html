@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<title>Momentum Effects — Scroll Animation Demos</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Momentum Effects · Demo</span>
+    <h1>Six scroll animations,<br/><em>one page to learn them.</em></h1>
+    <p class="lede">
+      原型自 <a href="https://uninspired.app/momentum/" target="_blank" rel="noopener">Momentum</a> 的 preset 風格。
+      每個區塊都是獨立的 scroll-linked 動畫，
+      帶有註解的原始碼可以直接拿去用。
+    </p>
+    <div class="hint">↓ 向下捲動</div>
+  </div>
+</section>
+
+<!-- ============ 01 — STAIRS OVERLAP ============ -->
+<section class="effect" id="fx-stairs">
+  <div class="wrap">
+    <span class="label">01 · Stairs Overlap</span>
+    <h2>階梯式疊入</h2>
+    <p>五張圖以遞增的延遲 + 垂直位移進入畫面，形成階梯輪廓。</p>
+  </div>
+  <div class="stairs">
+    <div class="stairs__item" style="--i:0">01</div>
+    <div class="stairs__item" style="--i:1">02</div>
+    <div class="stairs__item" style="--i:2">03</div>
+    <div class="stairs__item" style="--i:3">04</div>
+    <div class="stairs__item" style="--i:4">05</div>
+  </div>
+</section>
+
+<!-- ============ 02 — CURVED FOUR ROW ============ -->
+<section class="effect" id="fx-curved">
+  <div class="wrap">
+    <span class="label">02 · Curved Four Row</span>
+    <h2>四排沿曲線滑動</h2>
+    <p>四排內容隨著滾動水平位移，每排速度不同，整體呈現曲線節奏。</p>
+  </div>
+  <div class="curved">
+    <div class="curved__row" data-speed="-1.2">
+      <span>Design</span><span>Culture</span><span>Sound</span><span>Form</span><span>Print</span><span>Motion</span><span>Still</span><span>Objects</span>
+    </div>
+    <div class="curved__row" data-speed="0.9">
+      <span>Cinema</span><span>Fashion</span><span>Ritual</span><span>Typography</span><span>Architecture</span><span>Craft</span><span>Nature</span><span>Color</span>
+    </div>
+    <div class="curved__row" data-speed="-0.6">
+      <span>Ambient</span><span>Folk</span><span>Industrial</span><span>Bauhaus</span><span>Surreal</span><span>Minimal</span><span>Organic</span><span>Retro</span>
+    </div>
+    <div class="curved__row" data-speed="1.4">
+      <span>Edo</span><span>Swiss</span><span>Latin</span><span>Mediterranean</span><span>Nordic</span><span>Modern</span><span>Vernacular</span><span>Avant-garde</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 — CLEAN SNAP ============ -->
+<section class="effect" id="fx-snap">
+  <div class="wrap">
+    <span class="label">03 · Clean Snap</span>
+    <h2>吸附式切換</h2>
+    <p>內部捲動容器用 CSS <code>scroll-snap</code>，每個面板強制對齊。</p>
+  </div>
+  <div class="snap">
+    <div class="snap__panel" style="--bg:#e8ded0">A</div>
+    <div class="snap__panel" style="--bg:#1a1a1a;--fg:#fafafa">B</div>
+    <div class="snap__panel" style="--bg:#c7d8d8">C</div>
+    <div class="snap__panel" style="--bg:#d6c4b6">D</div>
+  </div>
+</section>
+
+<!-- ============ 04 — SLIDE RIGHT ============ -->
+<section class="effect" id="fx-slide">
+  <div class="wrap">
+    <span class="label">04 · Slide Right</span>
+    <h2>右向滑入</h2>
+    <p>進入視窗時一次性 tween：從左側 <code>x:-100</code> 滑到定位。</p>
+  </div>
+  <div class="slide">
+    <div class="slide__item">Entry A</div>
+    <div class="slide__item">Entry B</div>
+    <div class="slide__item">Entry C</div>
+  </div>
+</section>
+
+<!-- ============ 05 — ZOOM DRIFT ============ -->
+<section class="effect" id="fx-zoom">
+  <div class="wrap">
+    <span class="label">05 · Zoom Drift</span>
+    <h2>縮放漂移</h2>
+    <p>Sticky 容器搭配進度換算 — 影像在凍結區間內從 1.3× 縮回 1×，輕微 y 偏移。</p>
+  </div>
+  <div class="zoom">
+    <div class="zoom__sticky">
+      <div class="zoom__img">
+        <span class="zoom__caption">ZOOM<br/>DRIFT</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 — REVEAL OVERLAP ============ -->
+<section class="effect" id="fx-reveal">
+  <div class="wrap">
+    <span class="label">06 · Reveal Overlap</span>
+    <h2>遮罩揭示</h2>
+    <p><code>clip-path</code> 從底部收起，上層內容逐漸顯露。</p>
+  </div>
+  <div class="reveal">
+    <div class="reveal__back">Background layer</div>
+    <div class="reveal__front">Revealed content</div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <span>Momentum Effects Demo</span>
+      <span><a href="https://github.com/wyaoguang3-code/momentum-effects-demo" target="_blank" rel="noopener">GitHub</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ SCRIPTS ============ -->
+<!-- GSAP core + ScrollTrigger loaded from CDN — no build step -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="effects.js"></script>
+</body>
+</html>
